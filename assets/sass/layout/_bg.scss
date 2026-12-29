@@ -27,8 +27,6 @@
 		}
 
 		&:before {
-			@include vendor('transition', 'background-color #{_duration(bg)} ease-in-out');
-			@include vendor('transition-delay', '#{_duration(intro)}');
 			background-image:		linear-gradient(to top, #{_palette(bg-overlay)}, #{_palette(bg-overlay)}),
 									url('../../images/overlay.png');
 			background-size:		auto,
@@ -46,23 +44,17 @@
 				'transform #{_duration(article)} ease-in-out',
 				'filter #{_duration(article)} ease-in-out'
 			));
-			background-image:		url('../../images/bg.jpg');
+			background-image:		url('../../images/nip1.jpg');
 			background-position:	center;
 			background-size:		cover;
 			background-repeat:		no-repeat;
 			z-index: 1;
 		}
 
-		body.is-article-visible & {
+		body:has(#main > article:target) & {
 			&:after {
 				@include vendor('transform', 'scale(1.0825)');
 				@include vendor('filter', 'blur(0.2rem)');
-			}
-		}
-
-		body.is-preload & {
-			&:before {
-				background-color: _palette(bg-alt);
 			}
 		}
 	}

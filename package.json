@@ -1,0 +1,13 @@
+{
+  "name": "ce-cao-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/site.test.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "sass": "1.77.8",
+    "sharp": "0.34.5"
+  }
+}

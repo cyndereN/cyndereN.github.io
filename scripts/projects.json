@@ -1,0 +1,565 @@
+[
+  {
+    "id": "console",
+    "title": "Console",
+    "projects": [
+      {
+        "name": "Dead Island 2",
+        "summary": "A pulp adventure FPS zombie-slaying game",
+        "items": [
+          "C++, Unreal",
+          "Decision Making",
+          "Animation",
+          "Combat",
+          "Navigation",
+          "EQS"
+        ],
+        "images": [
+          {
+            "file": "DI2.png",
+            "alt": "A first-person fight with zombies on a palm-lined street in Dead Island 2",
+            "caption": {
+              "before": "Gameplay Programmer @",
+              "text": "Dambuster Studios",
+              "href": "https://www.dsdambuster.com/",
+              "after": "."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indie",
+    "title": "PC/Indie",
+    "projects": [
+      {
+        "name": "Fertility, Crime, and Economy",
+        "summary": "A rogue-like strategic simulation game",
+        "items": [
+          "C#, Unity3D",
+          "Worked as game programmer as part of Tranzfuser competition",
+          "Core gameplay is to play the role of a governor, and draw up policies to rise up the birth rate, control the crime rate and make the society develop with a limited government budget",
+          "Worked with programmer, artist, project manager and designer"
+        ],
+        "images": [
+          {
+            "file": "FCE.png",
+            "alt": "A small robot presents a policy decision in Fertility, Crime, and Economy",
+            "caption": {
+              "text": "Steam Page",
+              "href": "https://store.steampowered.com/app/2741120/Fertility_Crime_and_Economy/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Story Cook",
+        "summary": "A Story-driven farming & managing game",
+        "items": [
+          "C#, Unity3D",
+          "Entered semi-final of 2022 Tencent Youth Game Designer Challenge",
+          "Core gameplay is to inject emotions into ingredients, cook them, and send them to NPCs that need corresponding emotions",
+          "Worked with artist and designer",
+          "Designed and Implemented Restaurant System and some of Diary System",
+          "Customer AI, JPS pathfinding"
+        ],
+        "images": [
+          {
+            "file": "story_cook.png",
+            "alt": "Pixel art restaurant interior and kitchen in Story Cook",
+            "caption": {
+              "text": "2022 Tencent Youth Game Designer Challenge.",
+              "href": "https://www.bilibili.com/video/BV1jF411A7Jj/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JNDP",
+        "summary": "An incremental idle desktop pet game.",
+        "items": [
+          "C#, Unity3D",
+          "Worked as game designer, game programmer",
+          "Converts your real-world typing into scores",
+          "Quirky talent trees, idle automation, healthy work reminders and in-game shop."
+        ],
+        "images": [
+          {
+            "file": "JNDP.png",
+            "alt": "A cartoon official holding a tray in JNDP"
+          }
+        ]
+      },
+      {
+        "name": "SpaceWar!",
+        "summary": "A maniac shooter battle royale game",
+        "items": [
+          "C++, Unreal",
+          "Core gameplay is to be the last-man-standing via dodging bullets, picking up items and shooting enemies",
+          "Enemy AI",
+          "Network function, multi-player mode",
+          "Tutorial"
+        ],
+        "images": [
+          {
+            "file": "SpaceWar.png",
+            "alt": "Players exchanging fire in a stone arena in SpaceWar!",
+            "caption": "Personal Project."
+          }
+        ]
+      },
+      {
+        "name": "Sea of Connections",
+        "summary": "An asynchronous social game",
+        "items": [
+          "C#, Unity3D",
+          "Focus on building and maintaining connections and emotional experience."
+        ],
+        "images": [
+          {
+            "file": "Sea_of_Connections.png",
+            "alt": "A constellation of players beside a conversation panel in Sea of Connections"
+          }
+        ]
+      },
+      {
+        "name": "WAPETS2.0",
+        "summary": "A multi-platform AI assistant pet with AR mode",
+        "items": [
+          "C#, Unity3D",
+          "Associated with IBM",
+          "Worked on AI, Desktop App, UI, AR, Research and Project Manager"
+        ],
+        "images": [
+          {
+            "file": "wapets.png",
+            "alt": "WAPETS desktop with a clock, timer, pet and AR controls",
+            "caption": {
+              "before": "COMP0016 Group Project - ",
+              "text": "Wapets2.0",
+              "href": "http://students.cs.ucl.ac.uk/2021/group38/index.html",
+              "after": " website."
+            }
+          }
+        ]
+      },
+      {
+        "name": "Virtual Judge",
+        "summary": "An interactive digital human with vivid expressions",
+        "items": [
+          "C#, Unity3D",
+          "During Internship at Lenovo"
+        ],
+        "images": [
+          {
+            "file": "ai_chatbot.png",
+            "alt": "A virtual presenter next to a classroom screen",
+            "caption": {
+              "before": "Intern Unity3D Developer @",
+              "text": "LENOVO Research",
+              "href": "http://research.lenovo.com/webapp/view_English/index.html",
+              "after": "."
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ubiq Web Client",
+        "summary": "A websocket client for a social VR platform",
+        "items": [
+          "JavaScript, Node.JS",
+          "During Internship at UCL"
+        ],
+        "images": [
+          {
+            "file": "ubiqwebclient.png",
+            "alt": "The browser-based Ubiq room list",
+            "caption": {
+              "before": "Research Intern @",
+              "text": "VECG lab, UCL",
+              "href": "http://vecg.cs.ucl.ac.uk/",
+              "after": "."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mobile",
+    "title": "Mobile",
+    "projects": [
+      {
+        "name": "江南百景图 / Jiang Nan / Canal Towns",
+        "summary": "An ancient Chinese style city-building and management simulation game",
+        "items": [
+          "C#, Unity"
+        ],
+        "images": [
+          {
+            "file": "jiangnan.jpg",
+            "alt": "A painted canal town with a crowded arch bridge",
+            "caption": {
+              "before": "Gameplay Programmer @",
+              "text": "Coconut Island",
+              "href": "https://www.coconut.is/",
+              "after": "."
+            }
+          }
+        ]
+      },
+      {
+        "name": "HoB",
+        "summary": "A Match-3 game framework of ECS architecture",
+        "items": [
+          "C#, Unity3D",
+          "During Internship at Magic Tavern",
+          "Implemented Diagonal Fall System",
+          "Refactored code with new mechanisms and components"
+        ],
+        "images": [
+          {
+            "file": "ECS_Match.jpg",
+            "alt": "A heart-shaped grid of colorful match-3 pieces",
+            "caption": {
+              "before": "Intern Unity3D Gameplay Programmer @",
+              "text": "Magic Tavern",
+              "href": "https://magictavern.com/",
+              "after": "."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "board",
+    "title": "Board",
+    "projects": [
+      {
+        "name": "Glittering Path",
+        "summary": "A Flip 7 inspired desktop game",
+        "items": [
+          "TypeScript, HTML/CSS, AI studio",
+          "Wanna gamble, or play safe?"
+        ],
+        "images": [
+          {
+            "file": "GlitteringPath.png",
+            "alt": "Card choices in Glittering Path",
+            "caption": {
+              "text": "Play",
+              "href": "https://glittering-path.ai.studio/",
+              "after": "."
+            }
+          }
+        ]
+      },
+      {
+        "name": "King of the Games",
+        "summary": "A chaotic party game",
+        "items": [
+          "nanDECK",
+          "Board game where players mash up random genres, themes, and restrictions to pitch the weirdest video game ever made.",
+          "Meta-game cards.",
+          "Poker collection."
+        ],
+        "images": [
+          {
+            "file": "King_of_the_Games.png",
+            "alt": "King of the Games box with a gold crown"
+          }
+        ]
+      },
+      {
+        "name": "Project Dawnlight, the Board Game",
+        "summary": "A sci-fi political-economy tabletop social game",
+        "items": [
+          "nanDECK",
+          "Play your role, choose to collaborate or sabotage, and try to gain more influence & computing power!"
+        ],
+        "images": [
+          {
+            "file": "PDBoardGame.jpg",
+            "alt": "Project Dawnlight board with city districts and playing cards"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jam",
+    "title": "Game Jam",
+    "label": "Jam",
+    "projects": [
+      {
+        "name": "Fried Sauce Noodle",
+        "summary": "A bite-sized, micro-narrative cooking sim",
+        "items": [
+          "Godot",
+          "Worked as game designer, game programmer as part of ECiG Game Jam",
+          "Tap, drag, and stir your way through a morning at a Beijing hutong stall: slow-fry a pot of zhajiang until it turns jujube red, then get the bowl right for whoever walks in."
+        ],
+        "images": [
+          {
+            "file": "FriedSauceNoodle.jpg",
+            "alt": "A hutong stall wok ready for frying zhajiang",
+            "caption": {
+              "text": "itch.io Page",
+              "href": "https://cynderen.itch.io/fried-sauce-noodles"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shanghai Dating Simulator",
+        "summary": "A dating-app simulator game",
+        "items": [
+          "Python, JavaScript",
+          "Swipe, match, text, and date several people at once — except everyone is an adult fruit living in Shanghai.",
+          "Worked as game designer, game programmer as part of cococamp Game Jam"
+        ],
+        "images": [
+          {
+            "file": "SHDS.png",
+            "alt": "A fruit profile with like and reject buttons",
+            "caption": {
+              "text": "itch.io Page",
+              "href": "https://cynderen.itch.io/guoran"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ofuro GO!",
+        "summary": "A rogue-lite casual shooter game",
+        "items": [
+          "C#, Unity3D",
+          "Worked as game designer, game programmer as part of Global Game Jam",
+          "Worked with artist, producer and programmer"
+        ],
+        "images": [
+          {
+            "file": "ofuro.png",
+            "alt": "Bubbles floating over a bathtub in Ofuro GO!",
+            "caption": {
+              "text": "Global Game Jam Page",
+              "href": "https://globalgamejam.org/games/2025/ofuro-go-0",
+              "newTab": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "Back to the Bits",
+        "summary": "A rhythm-based action game",
+        "items": [
+          "C#, Unity3D",
+          "Worked as designer, producer, game programmer as part of Crazy Web Game Jam",
+          "Implemented hook mechanism",
+          "Worked with artist, animator and programmer"
+        ],
+        "images": [
+          {
+            "file": "BttB.png",
+            "alt": "A top-down view of the arena in Back to the Bits"
+          }
+        ]
+      },
+      {
+        "name": "A Gift For D22",
+        "summary": "An incremental casual audio puzzle game",
+        "items": [
+          "JavaScript, HTML",
+          "Worked as designer, producer, game programmer as part of Tripo World Building Game Jam",
+          "Beijing underground music inspired",
+          "Follows the player becoming a musician and taking the stage",
+          "Worked with artist"
+        ],
+        "images": [
+          {
+            "file": "AGiftForD22.png",
+            "alt": "The black-and-white title screen of A Gift For D22"
+          }
+        ]
+      },
+      {
+        "name": "Echo Diver",
+        "summary": "A 2D side-scrolling adventure game",
+        "items": [
+          "C#, Unity3D",
+          "Worked as designer as part of Ludum Dare 57 Game Jam"
+        ],
+        "images": [
+          {
+            "file": "EchoDiver.png",
+            "alt": "A glowing ball and line segments against a dark background"
+          }
+        ]
+      },
+      {
+        "name": "Game Jam Rater",
+        "summary": "A pairwise judging tool for game jam submissions",
+        "items": [
+          "JavaScript, HTML, CSS",
+          "Built for jam judging. Admin account can manage the version, participant, distribute keys. User account can comment, score and play the game."
+        ],
+        "images": [
+          {
+            "file": "GameJamRater.png",
+            "alt": "Game Jam Rater comparing two submissions"
+          }
+        ]
+      },
+      {
+        "name": "Magic Brush",
+        "summary": "An adventure MR game design",
+        "items": [
+          "Using MR Ink Stylus for Meta Quest at XR Designer Challenge",
+          "Core gameplay is using a magical brush in VR to create objects that interact with the environment to solve puzzles"
+        ],
+        "images": [
+          {
+            "file": "Magic_Brush.jpg",
+            "alt": "Virtual paint flowing onto a real tabletop"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "title": "Learning",
+    "projects": [
+      {
+        "name": "Game AI Prototypes",
+        "summary": "A collection of AI technique implementations of games - built for learning purpose.",
+        "images": [
+          {
+            "file": "Animation.png",
+            "alt": "Character animation preview and node graph",
+            "caption": "Animation"
+          },
+          {
+            "file": "EQS&BT.png",
+            "alt": "A combat scene beside its behaviour tree",
+            "caption": "Behaviour Tree with EQS"
+          },
+          {
+            "file": "MASS.png",
+            "alt": "Mannequins moving through an Unreal Engine test level",
+            "caption": "State Tree with MASS"
+          },
+          {
+            "file": "Navigation.png",
+            "alt": "Red obstacles and a green path on a navigation grid",
+            "caption": "Navigation"
+          },
+          {
+            "file": "SO.png",
+            "alt": "A mannequin approaching interactive objects",
+            "caption": "Smart Objects"
+          },
+          {
+            "file": "Ragdoll.png",
+            "alt": "A fallen mannequin in a physics test scene",
+            "caption": "Ragdoll"
+          }
+        ]
+      },
+      {
+        "name": "More Projects",
+        "summary": {
+          "before": "Please see ",
+          "text": "GITHUB REPOs",
+          "href": "https://github.com/cyndereN",
+          "after": " for more!"
+        },
+        "items": [
+          "Game-Design-Learning",
+          "Game-Development-Learning",
+          "C-Game-Development-Learning",
+          "Game-AI",
+          "Tank-Battle-3D",
+          "Snake",
+          "Pac-Man",
+          "..."
+        ],
+        "images": [
+          {
+            "file": "UE_Platformer.png",
+            "alt": "A side-scrolling platform level with trees and stone ruins",
+            "caption": "2D"
+          },
+          {
+            "file": "Pacman3D.png",
+            "alt": "A top-down maze with collectibles",
+            "caption": "Top-down 3D Pacman"
+          },
+          {
+            "file": "OctoPath.png",
+            "alt": "Pixel art characters in a three-dimensional town square",
+            "caption": "HD-2D"
+          },
+          {
+            "file": "RPG.png",
+            "alt": "A character fighting enemies in shallow water",
+            "caption": "3D RPG"
+          },
+          {
+            "file": "Multiplayer.png",
+            "alt": "Two game clients running side by side",
+            "caption": "Multiplayer"
+          },
+          {
+            "file": "VN_Framework.png",
+            "alt": "Two characters above a visual novel dialogue box",
+            "caption": "Visual Novel Framework"
+          },
+          {
+            "file": "TD.png",
+            "alt": "A winding path and marked tower placements",
+            "caption": "Tower Defense"
+          },
+          {
+            "file": "SRPG.png",
+            "alt": "A tactical grid highlighting the selected unit and its attack area",
+            "caption": "SRPG"
+          }
+        ]
+      },
+      {
+        "name": "Matr1x",
+        "summary": "An educational game for learning matrix",
+        "items": [
+          "Python, pygame",
+          "Selected as excellent work",
+          "Worked on menu system, rankings, music and sound effects"
+        ],
+        "images": [
+          {
+            "file": "matrix.png",
+            "alt": "Matr1x menu with exercise and ranking options",
+            "caption": "ENGF0002 group project."
+          }
+        ]
+      },
+      {
+        "name": "CのNotePad",
+        "summary": "A wechat weblet for notes and to-do lists",
+        "items": [
+          "My very first project",
+          "A common-use button"
+        ],
+        "images": [
+          {
+            "file": "app.png",
+            "alt": "The C:// NotePad title screen",
+            "caption": "Later developed a website version and a blog."
+          }
+        ]
+      }
+    ]
+  }
+]
