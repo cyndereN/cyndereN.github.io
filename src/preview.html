@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ce Cao · 分享卡片预览</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0 auto; max-width: 1180px; padding: 36px 5vw; color: #162433; background: #f1f4f7; font: 16px/1.45 system-ui, sans-serif }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px }
+    h1 { margin: 0; font-size: clamp(22px, 3vw, 32px) }
+    a { color: #185783; text-underline-offset: 4px }
+    p { color: #556372; font-size: 14px; margin: 8px 0 24px }
+    main { display: grid; gap: 26px; grid-template-columns: repeat(auto-fit, minmax(min(360px,100%),1fr)) }
+    main a { border-radius: 16px; background: white; border: 1px solid #d3dce4; color: inherit; overflow: hidden; text-decoration: none }
+    main a:hover, main a:focus-visible { border-color: #185783; box-shadow: 0 4px 15px #12294112 }
+    img { display: block; width: 100%; aspect-ratio: 1200/630 }
+    section { padding: 16px 20px 20px }
+    small { color: #667688; text-transform: uppercase; letter-spacing: 0.08em }
+    h2 { font-size: 19px; line-height: 1.25; margin: 5px 0 }
+    section p { margin: 0 }
+  </style>
+</head>
+<body>
+  <header><h1>分享卡片预览</h1><a href="/">查看首页 ↗</a></header>
+  <p>点击卡片打开本地页面。预览使用网页中的 Open Graph 数据，各平台的裁切和文字长度可能不同。</p>
+  <main></main>
+  <template>
+    <a><img loading="lazy" alt=""><section><small></small><h2></h2><p></p></section></a>
+  </template>
+  <script type="module">
+    const parse = new DOMParser();
+    const sitemap = await fetch('/sitemap.xml').then(response => response.text());
+    const urls = parse.parseFromString(sitemap, 'application/xml').querySelectorAll('loc');
+    for (const loc of urls) {
+      const url = new URL(loc.textContent);
+      const html = await fetch(url.pathname).then(response => response.text());
+      const head = parse.parseFromString(html.split('</head>')[0] + '</head>', 'text/html');
+      const meta = name => head.querySelector('meta[property="og:' + name + '"]').content;
+      const card = document.querySelector('template').content.firstElementChild.cloneNode(true);
+      card.href = url.pathname;
+      card.querySelector('img').src = new URL(meta('image')).pathname;
+      card.querySelector('img').alt = meta('image:alt');
+      card.querySelector('small').textContent = url.hostname;
+      card.querySelector('h2').textContent = meta('title');
+      card.querySelector('p').textContent = meta('description');
+      document.querySelector('main').append(card);
+    }
+  </script>
+</body>
+</html>

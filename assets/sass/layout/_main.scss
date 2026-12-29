@@ -28,7 +28,7 @@
 			background-color: transparentize(_palette(bg), 0.15);
 			border-radius: _size(border-radius);
 
-			&:target {
+			&:target, body.section-page & {
 				display: block;
 			}
 
@@ -99,13 +99,24 @@
 	}
 
 // Fragment navigation works independently of scripts and animation timing.
-#main:not(:has(> article:target)),
+body:not(.section-page) #main:not(:has(> article:target)),
 #wrapper:has(#main > article:target) > :is(#header, #footer) {
   display: none;
 }
 
 .category-group[hidden] {
   display: none;
+}
+
+.section-page h1.major {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  letter-spacing: _font(letter-spacing-heading);
+
+  @include breakpoint('<=small') {
+    font-size: 1.25em;
+    line-height: 1.5;
+  }
 }
 
 .category-filters {
@@ -120,7 +131,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #header, #footer, #main article:target {
+  #header, #footer, #main article:target, .section-page article {
     animation: appear _duration(article) ease-out;
   }
 }

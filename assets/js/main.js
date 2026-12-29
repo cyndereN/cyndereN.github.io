@@ -1,7 +1,15 @@
-// Native fragment links and CSS :target handle navigation, even without JavaScript.
 (() => {
   const main = document.getElementById('main');
-  const activeArticle = () => main.querySelector('article:target');
+  if (!document.body.classList.contains('section-page')) {
+    // Preserve old bookmarks while giving copied links their own share metadata.
+    function followBookmark() {
+      const link = document.getElementById('nav-' + location.hash.slice(1));
+      if (link) location.replace(link.href);
+    }
+    window.addEventListener('hashchange', followBookmark);
+    followBookmark();
+    return;
+  }
 
   function addFilters(article) {
     const groups = [...article.querySelectorAll('.category-group')];
@@ -9,7 +17,7 @@
 
     const nav = document.createElement('nav');
     nav.className = 'category-filters';
-    nav.setAttribute('aria-label', article.querySelector('h2').textContent + ' categories');
+    nav.setAttribute('aria-label', article.querySelector('h1').textContent + ' categories');
 
     function addButton(filter, label) {
       const button = document.createElement('button');
@@ -43,29 +51,15 @@
     groups[0].before(nav);
   }
 
-  main.querySelectorAll('article').forEach(addFilters);
-
-  let previous = activeArticle();
-  window.addEventListener('hashchange', () => {
-    const article = activeArticle();
-    const returnLink = [...document.querySelectorAll('#header nav a')]
-      .find(link => previous && link.hash === '#' + previous.id);
-    // A fast Tab can already have moved focus inside the new article.
-    if (!article?.contains(document.activeElement)) {
-      (article || returnLink)?.focus({ preventScroll: true });
-    }
-    if (!article || CSS.supports('selector(:has(*))')) window.scrollTo(0, 0);
-    previous = article;
-  });
+  const article = main.querySelector('article');
+  const home = article.querySelector('.close');
+  addFilters(article);
 
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && activeArticle()) location.hash = '';
+    if (event.key === 'Escape') home.click();
   });
 
   document.addEventListener('click', event => {
-    const article = activeArticle();
-    if (article && !article.contains(event.target) && !event.target.closest('a')) {
-      location.hash = '';
-    }
+    if (!article.contains(event.target) && !event.target.closest('a')) home.click();
   });
 })();
