@@ -51,7 +51,7 @@
 			z-index: 1;
 		}
 
-		body:has(#main > article:target) & {
+		body:has(#main > article:target) &, body.section-page & {
 			&:after {
 				@include vendor('transform', 'scale(1.0825)');
 				@include vendor('filter', 'blur(0.2rem)');

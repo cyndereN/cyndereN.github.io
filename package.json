@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
+    "preview": "node scripts/preview.cjs",
     "test": "node --test tests/site.test.cjs"
   },
   "devDependencies": {

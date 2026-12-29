@@ -1,0 +1,4 @@
+interface:
+  display_name: "检查页面 SEO 和分享预览"
+  short_description: "更新个人网站栏目后，核对对应页面和首页的搜索摘要与分享卡片"
+  default_prompt: "请用 $review-page-seo 核对这次内容更新涉及的页面，说明哪些分享信息需要调整及原因。"

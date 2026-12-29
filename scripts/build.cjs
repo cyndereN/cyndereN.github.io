@@ -3,13 +3,9 @@ const path = require('node:path');
 const sharp = require('sharp');
 const sass = require('sass');
 const categories = require('./projects.json');
+const { escape, pages, metadata, robots, sitemap } = require('./seo.cjs');
 
 process.chdir(path.join(__dirname, '..'));
-
-function escape(value) {
-  return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-}
 
 function renderText(value) {
   if (typeof value === 'string') return escape(value);
@@ -53,10 +49,23 @@ async function renderImage({ file, alt, caption }) {
   return lines;
 }
 
+// The same articles power the standalone pages and the original fragment links.
+function renderSection(html, id) {
+  const article = [...html.matchAll(/<article id="([^"]+)"[^>]*>[\s\S]*?<\/article>/g)]
+    .find(match => match[1] === id);
+  if (!article) throw new Error(`Missing section: ${id}`);
+  const content = article[0]
+    .replace('class="close" href="#"', `class="close" href="index.html#nav-${id}"`)
+    .replace('<h2 ', '<h1 ').replace('</h2>', '</h1>');
+  return html.replace('<body>', '<body class="section-page">')
+    .replace(/<header id="header">[\s\S]*?<\/footer>/, () =>
+      `<main id="main">\n\t\t\t\t\t\t\t${content}\n\t\t\t\t\t</main>`);
+}
+
 // Only publish assets the page uses. The source image directory also contains private documents.
 function stageSite(html) {
   const files = new Set([
-    'index.html', 'assets/css/main.css', 'assets/js/main.js',
+    'assets/css/main.css', 'assets/js/main.js', 'images/ce-cao-gameplay.jpg',
     'images/overlay.png', 'images/nip1.jpg'
   ]);
   for (const [, src] of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/gi)) {
@@ -73,7 +82,15 @@ function stageSite(html) {
     fs.mkdirSync(path.dirname(target), { recursive: true });
     fs.copyFileSync(file, target);
   }
-  console.log(`Staged ${files.size} files for GitHub Pages in dist/`);
+  fs.writeFileSync(path.join(output, 'robots.txt'), robots);
+  fs.writeFileSync(path.join(output, 'sitemap.xml'), sitemap);
+  for (const page of pages) {
+    const content = page.id ? renderSection(html, page.id) : html;
+    const rendered = content.replace('<!-- Metadata -->', () => metadata(page));
+    fs.writeFileSync(path.join(output, page.file), rendered);
+    fs.writeFileSync(page.file, rendered);
+  }
+  console.log('Built home, experience, portfolio and about in dist/');
 }
 
 async function build() {
@@ -103,7 +120,6 @@ async function build() {
   fs.writeFileSync('assets/css/main.css', (css + '\n').replaceAll('\n', '\r\n'));
   const separator = html.includes('\r\n') ? '\r\n' : '\n';
   const page = html.replace(region, () => lines.join(separator + '\t'.repeat(8)));
-  fs.writeFileSync('index.html', page);
   stageSite(page);
 }
 
