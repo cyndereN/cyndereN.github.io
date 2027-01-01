@@ -131,14 +131,25 @@ body:not(.section-page) #main:not(:has(> article:target)),
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #header, #footer, #main article:target, .section-page article {
-    animation: appear _duration(article) ease-out;
+  #header, #footer {
+    animation: appear 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  #main article:target, .section-page article {
+    animation: enter-section 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
 
 @keyframes appear {
   from {
     opacity: 0;
+  }
+}
+
+@keyframes enter-section {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
   }
 }
 
